@@ -1,0 +1,12 @@
+
+# Standard WST ignores: secrets, logs and local tool settings
+.env
+.env.*
+!.env.example
+*.log
+debug.log
+.claude/settings.local.json
+*.pfx
+*.pem
+*.key
+*.kdbx
